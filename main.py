@@ -20,9 +20,10 @@ prediction=st.button("Predict")
 
 if prediction:
     X_array=np.array(x)
-    price=int(model.predict(X_array))
+    price=int(model.predict(X_array).item())
     st.write(f"House price={price}")
 
 else:
     st.write("Please click on the predict button")
+
 st.markdown('-----')
