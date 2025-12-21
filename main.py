@@ -9,7 +9,7 @@ st.markdown('-----')
 bedroom=st.number_input("bedroom number",min_value=0,value=0)
 bathroom=st.number_input("bathroom number",min_value=0,value=0)
 living_area =st.number_input("Enter the living area",min_value=0,value=2000)
-condition_of_house=st.number_input("Condition of house",min_value=0,value=3)
+condition_of_house=st.number_input("Condition of house (rate out of 10)",min_value=0,value=3)
 number_of_school=st.number_input("School min value",min_value=0,value=0)
 
 st.markdown("---")
@@ -27,6 +27,7 @@ else:
     st.write("Please click on the predict button")
 
 st.markdown('-----')
+
 
 
 
