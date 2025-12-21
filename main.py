@@ -3,7 +3,7 @@ import joblib
 import numpy as np
 
 model= joblib.load('Random_search.pkl')
-st.title("Prediction")
+st.title("Souvik ML House Prediction")
 st.markdown('-----')
 
 bedroom=st.number_input("bedroom number",min_value=0,value=0)
@@ -21,9 +21,10 @@ prediction=st.button("Predict")
 if prediction:
     X_array=np.array(x)
     price=int(model.predict(X_array).item())
-    st.write(f"House price={price}")
+    st.write(f"House price in ₹ ={price}")
 
 else:
     st.write("Please click on the predict button")
 
 st.markdown('-----')
+
