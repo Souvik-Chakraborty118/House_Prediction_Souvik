@@ -17,16 +17,17 @@ st.markdown("---")
 x=[[bedroom,bathroom,living_area,condition_of_house,number_of_school]]
 
 prediction=st.button("Predict")
-
-if prediction:
-    X_array=np.array(x)
-    price=int(model.predict(X_array).item())
-    st.write(f"House price in ₹ ={price}")
+if condition_of_house<=10:
+    if prediction:
+        X_array=np.array(x)
+        price=int(model.predict(X_array).item())
+        st.write(f"House price in ₹ ={price}")
 
 else:
     st.write("Please click on the predict button")
 
 st.markdown('-----')
+
 
 
 
