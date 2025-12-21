@@ -23,10 +23,13 @@ if condition_of_house<=10:
         price=int(model.predict(X_array).item())
         st.write(f"House price in ₹ ={price}")
 
+    else:
+        st.write("Please click on the predict button")
 else:
-    st.write("Please click on the predict button")
+    st.write("Please enter valid input for Condition of House")
 
 st.markdown('-----')
+
 
 
 
